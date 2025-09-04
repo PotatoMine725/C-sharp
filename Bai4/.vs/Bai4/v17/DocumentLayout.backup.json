@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\C#\\Bai4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\bai4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\bai4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\bai4.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\bai4.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\structdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\structdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\collections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\collections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\jaggedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\jaggedarray.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\mang2chieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\mang2chieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|d:\\code\\c#\\bai4\\bai4\\mang1chieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE47F8E1-C128-4D0E-AEE9-8DCE136C3243}|Bai4\\Bai4.csproj|solutionrelative:bai4\\mang1chieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai4",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\Bai4.csproj",
+              "RelativeDocumentMoniker": "Bai4\\Bai4.csproj",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\Bai4.csproj",
+              "RelativeToolTip": "Bai4\\Bai4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-29T02:21:34.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StructDemo.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\StructDemo.cs",
+              "RelativeDocumentMoniker": "Bai4\\StructDemo.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\StructDemo.cs",
+              "RelativeToolTip": "Bai4\\StructDemo.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswFQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T02:57:39.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bai4",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\Bai4.csproj",
+              "RelativeDocumentMoniker": "Bai4\\Bai4.csproj",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\Bai4.csproj",
+              "RelativeToolTip": "Bai4\\Bai4.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-29T02:49:31.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JaggedArray.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\JaggedArray.cs",
+              "RelativeDocumentMoniker": "Bai4\\JaggedArray.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\JaggedArray.cs",
+              "RelativeToolTip": "Bai4\\JaggedArray.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T02:35:33.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\Program.cs",
+              "RelativeDocumentMoniker": "Bai4\\Program.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\Program.cs",
+              "RelativeToolTip": "Bai4\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T02:13:09.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Collections.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\Collections.cs",
+              "RelativeDocumentMoniker": "Bai4\\Collections.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\Collections.cs",
+              "RelativeToolTip": "Bai4\\Collections.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwC4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T02:38:30.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mang2Chieu.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\Mang2Chieu.cs",
+              "RelativeDocumentMoniker": "Bai4\\Mang2Chieu.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\Mang2Chieu.cs",
+              "RelativeToolTip": "Bai4\\Mang2Chieu.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T02:33:30.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Mang1Chieu.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai4\\Bai4\\Mang1Chieu.cs",
+              "RelativeDocumentMoniker": "Bai4\\Mang1Chieu.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai4\\Bai4\\Mang1Chieu.cs",
+              "RelativeToolTip": "Bai4\\Mang1Chieu.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwE4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T02:17:35.794Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
