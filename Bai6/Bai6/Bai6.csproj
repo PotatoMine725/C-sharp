@@ -5,9 +5,7 @@
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>
-		    Bai6.Program
-	  </StartupObject>
+	<StartupObject>Bai6.Program</StartupObject>
   </PropertyGroup>
 
 </Project>

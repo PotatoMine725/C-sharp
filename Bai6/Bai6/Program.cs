@@ -11,6 +11,7 @@
             tg1.Xuat();
 
             Hinh tg2 = new TamGiac();
+            tg2.Xuat();
         }
     }
 }
