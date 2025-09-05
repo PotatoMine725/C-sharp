@@ -1,0 +1,15 @@
+D:\Code\C#\Bai8\Bai8\bin\Debug\net9.0\Bai8.exe
+D:\Code\C#\Bai8\Bai8\bin\Debug\net9.0\Bai8.deps.json
+D:\Code\C#\Bai8\Bai8\bin\Debug\net9.0\Bai8.runtimeconfig.json
+D:\Code\C#\Bai8\Bai8\bin\Debug\net9.0\Bai8.dll
+D:\Code\C#\Bai8\Bai8\bin\Debug\net9.0\Bai8.pdb
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.AssemblyInfoInputs.cache
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.AssemblyInfo.cs
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.csproj.CoreCompileInputs.cache
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.sourcelink.json
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.dll
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\refint\Bai8.dll
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.pdb
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\Bai8.genruntimeconfig.cache
+D:\Code\C#\Bai8\Bai8\obj\Debug\net9.0\ref\Bai8.dll

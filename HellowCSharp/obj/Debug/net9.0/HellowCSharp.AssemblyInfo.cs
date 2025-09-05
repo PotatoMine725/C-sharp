@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HellowCSharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22e818250f16007ab9d4f07c9152e0c1cd09cf4f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75b7a17359cecba1176e51b2fba31b2efe6db0dc")]
 [assembly: System.Reflection.AssemblyProductAttribute("HellowCSharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HellowCSharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
