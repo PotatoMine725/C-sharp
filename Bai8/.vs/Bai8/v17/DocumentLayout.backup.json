@@ -48,7 +48,11 @@
               "RelativeDocumentMoniker": "Bai8\\ListCandidate.cs",
               "ToolTip": "D:\\Code\\C#\\Bai8\\Bai8\\ListCandidate.cs",
               "RelativeToolTip": "Bai8\\ListCandidate.cs",
+<<<<<<< HEAD
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAABVAAAAAAAAAA==",
+=======
+              "ViewState": "AgIAAGAAAAAAAAAAAAArwG0AAAAQAAAAAAAAAA==",
+>>>>>>> origin/main
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-05T02:21:55.206Z",
               "EditorCaption": ""
@@ -63,7 +67,12 @@
               "RelativeToolTip": "Bai8\\Intern.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2025-09-05T02:19:41.896Z"
+=======
+              "WhenOpened": "2025-09-05T02:19:41.896Z",
+              "EditorCaption": ""
+>>>>>>> origin/main
             },
             {
               "$type": "Document",
@@ -75,7 +84,12 @@
               "RelativeToolTip": "Bai8\\Fresher.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2025-09-05T02:17:41.906Z"
+=======
+              "WhenOpened": "2025-09-05T02:17:41.906Z",
+              "EditorCaption": ""
+>>>>>>> origin/main
             },
             {
               "$type": "Document",
@@ -87,7 +101,12 @@
               "RelativeToolTip": "Bai8\\Experience.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2025-09-05T02:13:14.521Z"
+=======
+              "WhenOpened": "2025-09-05T02:13:14.521Z",
+              "EditorCaption": ""
+>>>>>>> origin/main
             },
             {
               "$type": "Document",
@@ -99,7 +118,12 @@
               "RelativeToolTip": "Bai8\\Candidate.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2025-09-05T02:08:42.671Z"
+=======
+              "WhenOpened": "2025-09-05T02:08:42.671Z",
+              "EditorCaption": ""
+>>>>>>> origin/main
             },
             {
               "$type": "Document",
@@ -111,7 +135,12 @@
               "RelativeToolTip": "Bai8\\IFile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2025-09-05T02:07:22.76Z"
+=======
+              "WhenOpened": "2025-09-05T02:07:22.76Z",
+              "EditorCaption": ""
+>>>>>>> origin/main
             },
             {
               "$type": "Document",
@@ -123,7 +152,12 @@
               "RelativeToolTip": "Bai8\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAgwBsAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< HEAD
               "WhenOpened": "2025-09-05T02:05:35.11Z"
+=======
+              "WhenOpened": "2025-09-05T02:05:35.11Z",
+              "EditorCaption": ""
+>>>>>>> origin/main
             }
           ]
         }
