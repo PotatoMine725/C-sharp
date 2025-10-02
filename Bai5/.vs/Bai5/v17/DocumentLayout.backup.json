@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\C#\\Bai5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AECBA6-CA1B-4FE2-9B8F-66EA86E19EC1}|Bai5\\Bai5.csproj|d:\\code\\c#\\bai5\\bai5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AECBA6-CA1B-4FE2-9B8F-66EA86E19EC1}|Bai5\\Bai5.csproj|solutionrelative:bai5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AECBA6-CA1B-4FE2-9B8F-66EA86E19EC1}|Bai5\\Bai5.csproj|d:\\code\\c#\\bai5\\bai5\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2AECBA6-CA1B-4FE2-9B8F-66EA86E19EC1}|Bai5\\Bai5.csproj|solutionrelative:bai5\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2AECBA6-CA1B-4FE2-9B8F-66EA86E19EC1}|Bai5\\Bai5.csproj|d:\\code\\c#\\bai5\\bai5\\bai5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C2AECBA6-CA1B-4FE2-9B8F-66EA86E19EC1}|Bai5\\Bai5.csproj|solutionrelative:bai5\\bai5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bai5",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai5\\Bai5\\Bai5.csproj",
+              "RelativeDocumentMoniker": "Bai5\\Bai5.csproj",
+              "ToolTip": "D:\\Code\\C#\\Bai5\\Bai5\\Bai5.csproj",
+              "RelativeToolTip": "Bai5\\Bai5.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T06:17:25.807Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Candidate.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai5\\Bai5\\Candidate.cs",
+              "RelativeDocumentMoniker": "Bai5\\Candidate.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai5\\Bai5\\Candidate.cs",
+              "RelativeToolTip": "Bai5\\Candidate.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwDcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:16:48.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai5\\Bai5\\Program.cs",
+              "RelativeDocumentMoniker": "Bai5\\Program.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai5\\Bai5\\Program.cs*",
+              "RelativeToolTip": "Bai5\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:12:18.758Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

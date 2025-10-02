@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DataClasses1">
+  <DataContextMoniker Name="/DataClasses1DataContext" />
+  <nestedChildShapes>
+    <classShape Id="51ee61ad-4c4d-47e0-b88a-463b4ba68944" absoluteBounds="3.875, 1.375, 2, 1.3862939453125">
+      <DataClassMoniker Name="/DataClasses1DataContext/Catalog" />
+      <nestedChildShapes>
+        <elementListCompartment Id="aaabcb87-c343-4cba-94f2-39825093a653" absoluteBounds="3.89, 1.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="25743c6a-61bc-419c-b6f5-26ed2c8f1321" absoluteBounds="5.125, 3.75, 2, 1.9631982421875">
+      <DataClassMoniker Name="/DataClasses1DataContext/Product" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ddfd0d92-3062-41ae-ba6d-715abe42366f" absoluteBounds="5.14, 4.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.5 : 2.7612939453125); (5.5 : 3.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Catalog/Catalog_Product" />
+      <nodes>
+        <classShapeMoniker Id="51ee61ad-4c4d-47e0-b88a-463b4ba68944" />
+        <classShapeMoniker Id="25743c6a-61bc-419c-b6f5-26ed2c8f1321" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

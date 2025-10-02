@@ -1,0 +1,14 @@
+D:\Code\C#\HellowCSharp\bin\Debug\net9.0\HellowCSharp.exe
+D:\Code\C#\HellowCSharp\bin\Debug\net9.0\HellowCSharp.deps.json
+D:\Code\C#\HellowCSharp\bin\Debug\net9.0\HellowCSharp.runtimeconfig.json
+D:\Code\C#\HellowCSharp\bin\Debug\net9.0\HellowCSharp.dll
+D:\Code\C#\HellowCSharp\bin\Debug\net9.0\HellowCSharp.pdb
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.AssemblyInfoInputs.cache
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.AssemblyInfo.cs
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.csproj.CoreCompileInputs.cache
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.dll
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\refint\HellowCSharp.dll
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.pdb
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\HellowCSharp.genruntimeconfig.cache
+D:\Code\C#\HellowCSharp\obj\Debug\net9.0\ref\HellowCSharp.dll

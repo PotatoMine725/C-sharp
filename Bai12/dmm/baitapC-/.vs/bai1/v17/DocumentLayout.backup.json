@@ -1,0 +1,375 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\C#\\dmm\\baitapC-\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\chitietsanpham.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\chitietsanpham.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\chitietsanpham.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\chitietsanpham.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\masterpageuser.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\masterpageuser.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\danhsachsanpham.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\danhsachsanpham.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pagegiohang.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\pagegiohang.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\admin\\gui\\quanlysanpham_gui.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\admin\\gui\\quanlysanpham_gui.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\admin\\businesslogic\\quanlysanpham_businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\admin\\businesslogic\\quanlysanpham_businesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\admin\\processdata\\quanlysanpham_processdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\admin\\processdata\\quanlysanpham_processdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\admin\\gui\\quanlysanpham_gui.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\admin\\gui\\quanlysanpham_gui.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\pagegiohang.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\pagegiohang.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\pagelogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\pagelogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\pagelogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\pagelogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|d:\\code\\c#\\dmm\\baitapc-\\bai1\\chitietsanpham.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\chitietsanpham.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\masterpageuser.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\masterpageuser.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\app_code\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\app_code\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\app_code\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\app_code\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\app_code\\xulydulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\app_code\\xulydulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\danhsachsanpham.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\danhsachsanpham.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\css\\iecss.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\css\\iecss.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|D:\\Code\\C#\\dmm\\baitapC-\\bai1\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E10733CB-A49E-43E2-9831-9306F53AB9FF}|bai1\\bai1.csproj|solutionrelative:bai1\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MasterPageUser.Master",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\MasterPageUser.Master",
+              "RelativeDocumentMoniker": "bai1\\MasterPageUser.Master",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\MasterPageUser.Master",
+              "RelativeToolTip": "bai1\\MasterPageUser.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-26T02:42:15.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "pageGIOHANG.aspx",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageGIOHANG.aspx",
+              "RelativeDocumentMoniker": "bai1\\pageGIOHANG.aspx",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageGIOHANG.aspx",
+              "RelativeToolTip": "bai1\\pageGIOHANG.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-19T03:21:06.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Danhsachsanpham.aspx",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Danhsachsanpham.aspx",
+              "RelativeDocumentMoniker": "bai1\\Danhsachsanpham.aspx",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Danhsachsanpham.aspx",
+              "RelativeToolTip": "bai1\\Danhsachsanpham.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-26T00:06:30.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CHITIETSANPHAM.aspx",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\CHITIETSANPHAM.aspx",
+              "RelativeDocumentMoniker": "bai1\\CHITIETSANPHAM.aspx",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\CHITIETSANPHAM.aspx",
+              "RelativeToolTip": "bai1\\CHITIETSANPHAM.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-26T02:05:35.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CHITIETSANPHAM.aspx.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\CHITIETSANPHAM.aspx.cs",
+              "RelativeDocumentMoniker": "bai1\\CHITIETSANPHAM.aspx.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\CHITIETSANPHAM.aspx.cs",
+              "RelativeToolTip": "bai1\\CHITIETSANPHAM.aspx.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:05:32.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QUANLYSANPHAM_PROCESSDATA.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\PROCESSDATA\\QUANLYSANPHAM_PROCESSDATA.cs",
+              "RelativeDocumentMoniker": "bai1\\Admin\\PROCESSDATA\\QUANLYSANPHAM_PROCESSDATA.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\PROCESSDATA\\QUANLYSANPHAM_PROCESSDATA.cs",
+              "RelativeToolTip": "bai1\\Admin\\PROCESSDATA\\QUANLYSANPHAM_PROCESSDATA.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:46:29.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QUANLYSANPHAM_GUI.aspx.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx.cs",
+              "RelativeDocumentMoniker": "bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx.cs",
+              "RelativeToolTip": "bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:25:20.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QUANLYSANPHAM_GUI.aspx",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx",
+              "RelativeDocumentMoniker": "bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx",
+              "RelativeToolTip": "bai1\\Admin\\GUI\\QUANLYSANPHAM_GUI.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-26T02:52:43.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QUANLYSANPHAM_BUSINESSLOGIC.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\BUSINESSLOGIC\\QUANLYSANPHAM_BUSINESSLOGIC.cs",
+              "RelativeDocumentMoniker": "bai1\\Admin\\BUSINESSLOGIC\\QUANLYSANPHAM_BUSINESSLOGIC.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Admin\\BUSINESSLOGIC\\QUANLYSANPHAM_BUSINESSLOGIC.cs",
+              "RelativeToolTip": "bai1\\Admin\\BUSINESSLOGIC\\QUANLYSANPHAM_BUSINESSLOGIC.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:17:47.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "pageLOGIN.aspx",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageLOGIN.aspx",
+              "RelativeDocumentMoniker": "bai1\\pageLOGIN.aspx",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageLOGIN.aspx",
+              "RelativeToolTip": "bai1\\pageLOGIN.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-26T02:23:12.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CART.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\App_Code\\CART.cs",
+              "RelativeDocumentMoniker": "bai1\\App_Code\\CART.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\App_Code\\CART.cs",
+              "RelativeToolTip": "bai1\\App_Code\\CART.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:21:10.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "pageLOGIN.aspx.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageLOGIN.aspx.cs",
+              "RelativeDocumentMoniker": "bai1\\pageLOGIN.aspx.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageLOGIN.aspx.cs",
+              "RelativeToolTip": "bai1\\pageLOGIN.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:31:46.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "pageGIOHANG.aspx.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageGIOHANG.aspx.cs",
+              "RelativeDocumentMoniker": "bai1\\pageGIOHANG.aspx.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\pageGIOHANG.aspx.cs",
+              "RelativeToolTip": "bai1\\pageGIOHANG.aspx.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T03:33:39.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CHITIETSANPHAM.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\CHITIETSANPHAM.aspx.designer.cs",
+              "RelativeDocumentMoniker": "bai1\\CHITIETSANPHAM.aspx.designer.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\CHITIETSANPHAM.aspx.designer.cs",
+              "RelativeToolTip": "bai1\\CHITIETSANPHAM.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:05:34.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\style.css",
+              "RelativeDocumentMoniker": "bai1\\style.css",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\style.css",
+              "RelativeToolTip": "bai1\\style.css",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAgwEUBAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-23T13:57:50.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MasterPageUser.Master.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\MasterPageUser.Master.cs",
+              "RelativeDocumentMoniker": "bai1\\MasterPageUser.Master.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\MasterPageUser.Master.cs",
+              "RelativeToolTip": "bai1\\MasterPageUser.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T02:59:05.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "XULYDULIEU.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\App_Code\\XULYDULIEU.cs",
+              "RelativeDocumentMoniker": "bai1\\App_Code\\XULYDULIEU.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\App_Code\\XULYDULIEU.cs",
+              "RelativeToolTip": "bai1\\App_Code\\XULYDULIEU.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:49:07.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITEM.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\App_Code\\ITEM.cs",
+              "RelativeDocumentMoniker": "bai1\\App_Code\\ITEM.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\App_Code\\ITEM.cs",
+              "RelativeToolTip": "bai1\\App_Code\\ITEM.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:21:45.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Danhsachsanpham.aspx.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Danhsachsanpham.aspx.cs",
+              "RelativeDocumentMoniker": "bai1\\Danhsachsanpham.aspx.cs",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\Danhsachsanpham.aspx.cs",
+              "RelativeToolTip": "bai1\\Danhsachsanpham.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:44:54.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\css\\style.css",
+              "RelativeDocumentMoniker": "bai1\\css\\style.css",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\css\\style.css",
+              "RelativeToolTip": "bai1\\css\\style.css",
+              "ViewState": "AgIAAOkCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-26T00:13:34.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "iecss.css",
+              "DocumentMoniker": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\css\\iecss.css",
+              "RelativeDocumentMoniker": "bai1\\css\\iecss.css",
+              "ToolTip": "D:\\Code\\C#\\dmm\\baitapC-\\bai1\\css\\iecss.css",
+              "RelativeToolTip": "bai1\\css\\iecss.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-26T00:14:32.457Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

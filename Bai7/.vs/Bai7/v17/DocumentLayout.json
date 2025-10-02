@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\C#\\Bai7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|d:\\code\\c#\\bai7\\bai7\\hinhtron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|solutionrelative:bai7\\hinhtron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|d:\\code\\c#\\bai7\\bai7\\bai7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|solutionrelative:bai7\\bai7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|d:\\code\\c#\\bai7\\bai7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|solutionrelative:bai7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|d:\\code\\c#\\bai7\\bai7\\hinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|solutionrelative:bai7\\hinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|d:\\code\\c#\\bai7\\bai7\\ihinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABB5463-309D-415B-A7C1-BB69EF23F6BE}|Bai7\\Bai7.csproj|solutionrelative:bai7\\ihinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai7",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai7\\Bai7\\Bai7.csproj",
+              "RelativeDocumentMoniker": "Bai7\\Bai7.csproj",
+              "ToolTip": "D:\\Code\\C#\\Bai7\\Bai7\\Bai7.csproj",
+              "RelativeToolTip": "Bai7\\Bai7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T08:11:15.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HinhTron.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai7\\Bai7\\HinhTron.cs",
+              "RelativeDocumentMoniker": "Bai7\\HinhTron.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai7\\Bai7\\HinhTron.cs",
+              "RelativeToolTip": "Bai7\\HinhTron.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA1wCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:05:40.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hinh.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai7\\Bai7\\Hinh.cs",
+              "RelativeDocumentMoniker": "Bai7\\Hinh.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai7\\Bai7\\Hinh.cs",
+              "RelativeToolTip": "Bai7\\Hinh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:02:36.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IHinh.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai7\\Bai7\\IHinh.cs",
+              "RelativeDocumentMoniker": "Bai7\\IHinh.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai7\\Bai7\\IHinh.cs",
+              "RelativeToolTip": "Bai7\\IHinh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:01:08.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\Bai7\\Bai7\\Program.cs",
+              "RelativeDocumentMoniker": "Bai7\\Program.cs",
+              "ToolTip": "D:\\Code\\C#\\Bai7\\Bai7\\Program.cs",
+              "RelativeToolTip": "Bai7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T08:00:40.554Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

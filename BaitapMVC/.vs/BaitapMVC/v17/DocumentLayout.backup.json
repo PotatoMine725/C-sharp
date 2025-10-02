@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\C#\\BaitapMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|d:\\code\\c#\\baitapmvc\\baitapmvc\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|solutionrelative:baitapmvc\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|d:\\code\\c#\\baitapmvc\\baitapmvc\\views\\hello\\hocmvckhongkho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|solutionrelative:baitapmvc\\views\\hello\\hocmvckhongkho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|d:\\code\\c#\\baitapmvc\\baitapmvc\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|solutionrelative:baitapmvc\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|d:\\code\\c#\\baitapmvc\\baitapmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|solutionrelative:baitapmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|d:\\code\\c#\\baitapmvc\\baitapmvc\\views\\hello\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{22FF95D5-0CC5-4737-A12A-246C43C90CCF}|BaitapMVC\\BaitapMVC.csproj|solutionrelative:baitapmvc\\views\\hello\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "BaitapMVC\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "BaitapMVC\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T07:24:37.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HocMVCKhongKho.cshtml",
+              "DocumentMoniker": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Views\\Hello\\HocMVCKhongKho.cshtml",
+              "RelativeDocumentMoniker": "BaitapMVC\\Views\\Hello\\HocMVCKhongKho.cshtml",
+              "ToolTip": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Views\\Hello\\HocMVCKhongKho.cshtml",
+              "RelativeToolTip": "BaitapMVC\\Views\\Hello\\HocMVCKhongKho.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T07:21:55.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Views\\Hello\\Index.cshtml",
+              "RelativeDocumentMoniker": "BaitapMVC\\Views\\Hello\\Index.cshtml",
+              "ToolTip": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Views\\Hello\\Index.cshtml",
+              "RelativeToolTip": "BaitapMVC\\Views\\Hello\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T07:18:28.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HelloController.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Controllers\\HelloController.cs",
+              "RelativeDocumentMoniker": "BaitapMVC\\Controllers\\HelloController.cs",
+              "ToolTip": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Controllers\\HelloController.cs",
+              "RelativeToolTip": "BaitapMVC\\Controllers\\HelloController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T07:13:47.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BaitapMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Code\\C#\\BaitapMVC\\BaitapMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BaitapMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T07:12:38.367Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
